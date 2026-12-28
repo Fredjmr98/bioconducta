@@ -1,1 +1,14 @@
-[]
+[
+    [
+  {
+    "numero": 1,
+    "slug": "molero-ramirez-2026a",
+    "titulo": "Mecanismo del movimiento y orientación de los cilios del placozoo Trichoplax adhaerens",
+    "autores": ["Molero-Ramírez, F. J."],
+    "resumen": "Ensayo expositivo sobre los mecanismos de la redirección del movimiento global de Trichoplax adhaerens basado en el trabajo de Leria et al. (2026).",
+    "palabras_clave": ["cuerpos basales", "orientación del movimiento", "Trichoplax adhaerens"],
+    "recibida": "2026-12-28",
+    "aceptada": "2026-12-28",
+    "publicada": "2026-12-28"
+  }
+]
